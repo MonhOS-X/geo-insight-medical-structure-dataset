@@ -1,0 +1,13 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This dataset package is prepared for release under the Creative Commons Attribution 4.0 International License, subject to compatibility with upstream source dataset licenses.
+
+You are free to share and adapt the covered material for any purpose, provided that appropriate credit is given, a link to the license is provided, and changes are indicated.
+
+Full legal code:
+
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Important upstream notice:
+
+The v1.0.0 data files are derived from public source datasets listed in data/v1.0.0/source_registry.csv. Those source licenses are marked as needs_review in this build. Do not publicly redistribute derived source content until upstream license compatibility has been reviewed.

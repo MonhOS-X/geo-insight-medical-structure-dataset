@@ -1,0 +1,7 @@
+source_id,source_name,source_type,original_format,recommended_use,license_status,include_in_v1,source_url,notes
+medquad,MedQuAD,medical_qa,parquet/csv,faq_content,needs_review,yes,https://huggingface.co/datasets/lavita/MedQuAD,Main QA source for v1.0 aligned content variants.
+liveqa_medical,LiveQA Medical TREC 2017,medical_qa,json,queries,needs_review,yes,https://huggingface.co/datasets/hyesunyun/liveqa_medical_trec2017,Realistic consumer health questions and reference answers.
+medicationqa,MedicationQA,medical_qa,parquet/csv,drug_faq,needs_review,yes,https://huggingface.co/datasets/truehealth/medicationqa,Drug-focused QA supplement.
+pubmedqa,PubMedQA,biomedical_literature_qa,json,paragraph_evidence,needs_review,no,https://pubmedqa.github.io/,Reserved for v1.1 or supplementary release.
+medmcqa,MedMCQA,medical_exam_qa,parquet/csv,exam_queries,needs_review,no,https://github.com/medmcqa/medmcqa,Reserved for v1.1 query expansion.
+wikidoc,Medical Meadow WikiDoc,medical_knowledge_qa,parquet/csv,paragraph_candidates,needs_review,no,https://huggingface.co/datasets/medalpaca/medical_meadow_wikidoc,Reserved for v1.1 paragraph candidates.
