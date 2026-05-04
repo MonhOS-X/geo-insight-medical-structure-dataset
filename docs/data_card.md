@@ -6,7 +6,7 @@ GEO-Insight Medical Structure Dataset
 
 ## Version
 
-1.0.0
+1.1.0
 
 ## Summary
 
@@ -20,13 +20,23 @@ v1.0.0 includes transformed rows from:
 - LiveQA Medical TREC 2017
 - MedicationQA
 
-The source registry is available at `data/v1.0.0/source_registry.csv`.
+v1.1.0 adds extension rows from:
+
+- PubMedQA
+- MedMCQA
+- Medical Meadow WikiDoc
+
+The source registries are available at `data/v1.0.0/source_registry.csv` and `data/v1.1.0/source_registry.csv`.
 
 ## Size
 
-- Samples: 17,191
-- Structure variants: 51,573
-- Queries: 17,191
+- v1.0.0 samples: 17,191
+- v1.0.0 structure variants: 51,573
+- v1.1.0 extension content samples: 10,998
+- v1.1.0 extension structure variants: 32,994
+- v1.1.0 extension queries: 204,153
+- v1.1.0 PubMedQA evidence rows: 1,000
+- v1.1.0 MedMCQA exam rows: 193,155
 
 ## Languages
 
@@ -34,7 +44,7 @@ English.
 
 ## Processing
 
-Records without usable answers were skipped. Each retained QA pair was converted into three aligned variants: FAQ, list, and paragraph. The transformations are deterministic and preserve the source answer text as much as possible.
+Records without usable answers were skipped. Each retained content QA pair was converted into three aligned variants: FAQ, list, and paragraph. MedMCQA is stored as exam-query data rather than aligned content variants.
 
 ## Safety
 

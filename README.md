@@ -18,6 +18,8 @@ Each sample is represented in three aligned structures:
 
 The shared key is `sample_id`. For every included `sample_id`, `content_variants.csv` contains exactly one row for each structure type.
 
+Version `1.1.0` is an extension release that adds biomedical literature evidence, medical exam questions, and WikiDoc-derived medical knowledge. It is stored separately under `data/v1.1.0/` to avoid duplicating the large v1.0.0 base files. Use v1.0.0 and v1.1.0 together for the full dataset.
+
 ## Version 1.0.0 Files
 
 | File | Description |
@@ -29,6 +31,20 @@ The shared key is `sample_id`. For every included `sample_id`, `content_variants
 | `data/v1.0.0/topic_metadata.csv` | Sample-level metadata and source tracing fields. |
 | `data/v1.0.0/queries.csv` | Source questions for evaluation and retrieval experiments. |
 | `data/v1.0.0/source_registry.csv` | Source registry and v1 inclusion status. |
+
+## Version 1.1.0 Files
+
+| File | Description |
+|---|---|
+| `data/v1.1.0/content_variants.csv` | Extension long-format content variants from PubMedQA and WikiDoc. |
+| `data/v1.1.0/aq.csv` | v1.1 FAQ / QA-like content only. |
+| `data/v1.1.0/list.csv` | v1.1 list-structured content only. |
+| `data/v1.1.0/paragraph.csv` | v1.1 paragraph-structured content only. |
+| `data/v1.1.0/topic_metadata.csv` | v1.1 sample-level metadata. |
+| `data/v1.1.0/queries.csv` | v1.1 source questions, including MedMCQA exam queries. |
+| `data/v1.1.0/evidence_context.csv` | PubMedQA context passages and answer labels. |
+| `data/v1.1.0/qa_exam.csv` | MedMCQA multiple-choice medical exam questions. |
+| `data/v1.1.0/source_registry.csv` | Source registry with v1.0/v1.1 inclusion flags. |
 
 ## Dataset Size
 
@@ -43,6 +59,20 @@ Source contribution after filtering records without usable answers:
 - MedQuAD: 16,407 samples
 - LiveQA Medical TREC 2017: 104 samples
 - MedicationQA: 680 samples
+
+Version `1.1.0` extension contains:
+
+- 10,998 aligned content samples
+- 32,994 structure variant rows
+- 204,153 query rows
+- 1,000 PubMedQA evidence rows
+- 193,155 MedMCQA exam rows
+
+v1.1.0 source contribution:
+
+- PubMedQA expert-labeled set: 1,000 content/evidence samples
+- Medical Meadow WikiDoc: 9,998 content samples after filtering empty records
+- MedMCQA: 193,155 exam-query rows
 
 ## Intended Use
 
@@ -70,7 +100,7 @@ The dataset is for research on content structure and LLM citation behavior. It i
 
 ## Source And License Notes
 
-The files are transformed from public source datasets listed in `data/v1.0.0/source_registry.csv`. The v1.0.0 build marks upstream license status as `needs_review`; complete upstream license review is required before public redistribution.
+The files are transformed from public source datasets listed in `data/v1.0.0/source_registry.csv` and `data/v1.1.0/source_registry.csv`. Complete upstream license review is recommended before public redistribution.
 
 The repository is prepared for a CC BY 4.0 style release for the dataset package, metadata, and transformations, subject to upstream source license compatibility.
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.0 - 2026-05-04
+
+### Added
+
+- Added PubMedQA expert-labeled biomedical literature QA extension.
+- Added PubMedQA evidence context table.
+- Added Medical Meadow WikiDoc content variants.
+- Added MedMCQA exam query table with train, validation, and test rows.
+- Added v1.1 query table covering PubMedQA, WikiDoc, and MedMCQA.
+- Updated documentation for v1.1 extension files.
+
 ## v1.0.0 - 2026-05-04
 
 ### Added

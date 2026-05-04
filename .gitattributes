@@ -6,3 +6,11 @@ data/v1.0.0/list.csv filter=lfs diff=lfs merge=lfs -text
 data/v1.0.0/paragraph.csv filter=lfs diff=lfs merge=lfs -text
 data/v1.0.0/queries.csv filter=lfs diff=lfs merge=lfs -text
 data/v1.0.0/topic_metadata.csv filter=lfs diff=lfs merge=lfs -text
+data/v1.1.0/aq.csv filter=lfs diff=lfs merge=lfs -text
+data/v1.1.0/content_variants.csv filter=lfs diff=lfs merge=lfs -text
+data/v1.1.0/evidence_context.csv filter=lfs diff=lfs merge=lfs -text
+data/v1.1.0/list.csv filter=lfs diff=lfs merge=lfs -text
+data/v1.1.0/paragraph.csv filter=lfs diff=lfs merge=lfs -text
+data/v1.1.0/qa_exam.csv filter=lfs diff=lfs merge=lfs -text
+data/v1.1.0/queries.csv filter=lfs diff=lfs merge=lfs -text
+data/v1.1.0/topic_metadata.csv filter=lfs diff=lfs merge=lfs -text
